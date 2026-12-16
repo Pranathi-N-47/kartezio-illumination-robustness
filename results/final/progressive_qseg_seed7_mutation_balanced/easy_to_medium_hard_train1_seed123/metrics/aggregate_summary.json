@@ -1,0 +1,11 @@
+{
+  "run_id": "easy_to_medium_hard_train1_seed123",
+  "experiment": "easy_to_medium_hard",
+  "seed": 123,
+  "train_q_seg": 0.942092208474645,
+  "test_q_seg": 0.4777693365961141,
+  "test_dice": 0.5969038482615144,
+  "test_iou": 0.48739875711470526,
+  "active_nodes": 4,
+  "history_length": 76
+}
