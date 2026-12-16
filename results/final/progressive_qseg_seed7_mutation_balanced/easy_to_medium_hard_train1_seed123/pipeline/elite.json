@@ -1,0 +1,114 @@
+{
+  "available_nodes": 8,
+  "active_nodes": 4,
+  "nodes": [
+    {
+      "node": 1,
+      "primitive": "Erode",
+      "edges": [
+        0
+      ],
+      "parameters": [
+        58,
+        140
+      ]
+    },
+    {
+      "node": 2,
+      "primitive": "OtsuThreshold",
+      "edges": [
+        1
+      ],
+      "parameters": [
+        39,
+        163
+      ]
+    },
+    {
+      "node": 6,
+      "primitive": "Inverse",
+      "edges": [
+        2
+      ],
+      "parameters": [
+        14,
+        33
+      ]
+    },
+    {
+      "node": 8,
+      "primitive": "GaussianBlur",
+      "edges": [
+        6
+      ],
+      "parameters": [
+        253,
+        6
+      ]
+    }
+  ],
+  "outputs": [
+    8
+  ],
+  "genotype": {
+    "chromosomes": {
+      "chromosome_0": {
+        "sequence": {
+          "outputs": [
+            8
+          ],
+          "matrix": [
+            [
+              9,
+              0,
+              58,
+              140
+            ],
+            [
+              5,
+              1,
+              39,
+              163
+            ],
+            [
+              5,
+              2,
+              108,
+              203
+            ],
+            [
+              13,
+              0,
+              144,
+              212
+            ],
+            [
+              13,
+              2,
+              170,
+              215
+            ],
+            [
+              1,
+              2,
+              14,
+              33
+            ],
+            [
+              8,
+              5,
+              219,
+              94
+            ],
+            [
+              3,
+              6,
+              253,
+              6
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

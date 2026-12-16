@@ -1,0 +1,125 @@
+{
+  "available_nodes": 8,
+  "active_nodes": 5,
+  "nodes": [
+    {
+      "node": 1,
+      "primitive": "Open",
+      "edges": [
+        0
+      ],
+      "parameters": [
+        84,
+        206
+      ]
+    },
+    {
+      "node": 2,
+      "primitive": "OtsuThreshold",
+      "edges": [
+        1
+      ],
+      "parameters": [
+        75,
+        167
+      ]
+    },
+    {
+      "node": 3,
+      "primitive": "Open",
+      "edges": [
+        2
+      ],
+      "parameters": [
+        21,
+        107
+      ]
+    },
+    {
+      "node": 4,
+      "primitive": "Open",
+      "edges": [
+        3
+      ],
+      "parameters": [
+        239,
+        147
+      ]
+    },
+    {
+      "node": 6,
+      "primitive": "Inverse",
+      "edges": [
+        4
+      ],
+      "parameters": [
+        253,
+        182
+      ]
+    }
+  ],
+  "outputs": [
+    6
+  ],
+  "genotype": {
+    "chromosomes": {
+      "chromosome_0": {
+        "sequence": {
+          "outputs": [
+            6
+          ],
+          "matrix": [
+            [
+              11,
+              0,
+              84,
+              206
+            ],
+            [
+              5,
+              1,
+              75,
+              167
+            ],
+            [
+              11,
+              2,
+              21,
+              107
+            ],
+            [
+              11,
+              3,
+              239,
+              147
+            ],
+            [
+              13,
+              1,
+              32,
+              255
+            ],
+            [
+              1,
+              4,
+              253,
+              182
+            ],
+            [
+              6,
+              1,
+              242,
+              152
+            ],
+            [
+              7,
+              0,
+              110,
+              52
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

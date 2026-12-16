@@ -1,0 +1,5 @@
+Elite pipeline: easy_to_medium_hard_allscenes_seed123
+Active nodes: 3 / 8
+node 1: Open edges=[0] params=[20, 123]
+node 2: OtsuThreshold edges=[1] params=[105, 114]
+node 6: Inverse edges=[2] params=[0, 126]

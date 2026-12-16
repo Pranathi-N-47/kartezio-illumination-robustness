@@ -1,0 +1,6 @@
+Elite pipeline: easy_to_medium_hard_train1_seed123
+Active nodes: 4 / 8
+node 1: Erode edges=[0] params=[58, 140]
+node 2: OtsuThreshold edges=[1] params=[39, 163]
+node 6: Inverse edges=[2] params=[14, 33]
+node 8: GaussianBlur edges=[6] params=[253, 6]

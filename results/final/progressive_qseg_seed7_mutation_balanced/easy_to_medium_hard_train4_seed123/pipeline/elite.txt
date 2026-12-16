@@ -1,0 +1,4 @@
+Elite pipeline: easy_to_medium_hard_train4_seed123
+Active nodes: 2 / 8
+node 2: OtsuThreshold edges=[0] params=[105, 173]
+node 6: Inverse edges=[2] params=[250, 180]
